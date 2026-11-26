@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11151c">
+<title>Low Code — Guia de estudo</title>
+<style>
+:root{color-scheme:dark;--bg:#11151c;--panel:#191f29;--line:#343f50;--muted:#b4c1d0;--ink:#f0f4fa;--accent:#a8d0ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}main,.wrap{max-width:900px;margin:auto;padding-inline:clamp(16px,5vw,48px)}header{padding:clamp(32px,8vw,80px) 0 32px;background:linear-gradient(145deg,#202e42,var(--bg) 85%)}h1{font-size:clamp(2.5rem,9vw,5rem);letter-spacing:-.06em;line-height:1;margin:.18em 0}.eyebrow{font-size:.77rem;font-weight:750;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}h2,h3{line-height:1.25}h2{font-size:clamp(1.6rem,5vw,2.3rem);margin:.2em 0 1rem}h3{margin:0 0 .45em}p{margin:.5em 0 1em}p:last-child{margin-bottom:0}.muted{color:var(--muted)}nav{position:sticky;top:0;z-index:1;background:var(--bg);border-block:1px solid var(--line)}nav .wrap{display:flex;justify-content:space-between;gap:4px}a{color:var(--accent)}nav a{text-decoration:none;padding:12px 5px;font-size:clamp(.82rem,3.6vw,1rem);font-weight:650}section{padding-block:32px;scroll-margin-top:64px;border-bottom:1px solid var(--line)}article,details,fieldset{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 12px;min-width:0}details{padding:0}summary{padding:13px 16px;cursor:pointer;font-weight:650}details p{padding:0 16px 14px}.grid{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.grid article{margin:0}.table{overflow:auto;margin:16px 0}table{border-collapse:collapse;width:100%;min-width:480px}th,td{padding:10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--accent)}button{border:1px solid var(--accent);border-radius:8px;background:var(--accent);color:#142235;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:44px}button.secondary{background:transparent;color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}label{display:flex;gap:10px;align-items:baseline;cursor:pointer;padding:8px;border-radius:6px}label:hover,label:focus-within{background:#29354a}input{accent-color:var(--accent);flex:none}legend{font-weight:750;padding:0 4px}output{display:block;margin-top:14px;font-weight:750}.correct{color:#9befbb}.review{color:#ffcc99}.actions{display:flex;flex-wrap:wrap;gap:10px}textarea{width:100%;min-height:160px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:12px;font:inherit}footer{padding:22px 0 36px;color:var(--muted)}@media(max-width:580px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="eyebrow">Guia de estudo</span><h1>Low Code</h1><p class="muted">RAD, desenvolvimento visual e integração entre sistemas.</p></div></header>
+<nav aria-label="Conteúdo"><div class="wrap"><a href="#conceitos">Conceitos</a><a href="#petcare">PetCare</a><a href="#integracao">Integração</a><a href="#simulado">Simulado</a></div></nav>
+<main>
+<section id="conceitos">
+<h2>Conceitos e plataformas</h2>
+<div class="grid">
+<article><h3>Low Code</h3><p>Combina componentes visuais, configurações e fórmulas. Código personalizado pode ser útil em regras específicas ou integrações que os recursos da plataforma não cobrem.</p></article>
+<article><h3>No Code</h3><p>Permite criar aplicações por configuração visual, sem escrever código. A lógica continua presente em condições, validações e regras definidas pelo autor.</p></article>
+<article><h3>RAD</h3><p>Rapid Application Development é uma abordagem de desenvolvimento com prototipação rápida, participação dos envolvidos, revisões e testes em ciclos.</p></article>
+<article><h3>Como trabalham juntos</h3><p>O Low Code facilita construir e ajustar versões. O RAD organiza o processo de apresentar uma versão, receber contribuições, decidir o que mudar e validar o resultado.</p></article>
+</div>
+<div class="table" role="region" aria-label="Comparação de plataformas Low Code" tabindex="0">
+<table><thead><tr><th>Plataforma</th><th>Foco</th><th>Diferencial na lista</th></tr></thead><tbody>
+<tr><td>Microsoft Power Apps</td><td>Aplicações corporativas</td><td>Integração com Microsoft 365, Azure e SharePoint.</td></tr>
+<tr><td>OutSystems</td><td>Sistemas corporativos robustos</td><td>Escalabilidade, segurança e integração com sistemas legados.</td></tr>
+<tr><td>Mendix</td><td>Desenvolvimento ágil e colaborativo</td><td>Aproxima equipes de negócio e de TI.</td></tr>
+<tr><td>Salesforce Lightning</td><td>CRM e automação interna</td><td>Fluxos e telas integrados aos dados de clientes da Salesforce.</td></tr>
+</tbody></table></div>
+<details><summary>Recursos de um aplicativo Low Code</summary><p><strong>Tela:</strong> organiza a interface. <strong>Formulário:</strong> visualiza ou edita registros. <strong>Galeria:</strong> mostra uma coleção de registros. <strong>Conector:</strong> permite acessar uma fonte de dados ou serviço. <strong>Fórmula:</strong> descreve comportamentos como filtros e navegação. No Power Apps, a linguagem de fórmulas é Power Fx.</p></details>
+<details><summary>Dados, regras e permissões</summary><p>Pense em um cadastro de animais. Tornar o tutor obrigatório é uma regra de validação. Vincular vários animais ao mesmo tutor é um relacionamento de um para muitos. Definir quais pessoas podem editar dados clínicos é uma decisão de permissão que deve ser aplicada à fonte de dados. Esconder um botão sozinho deixa a operação invisível na interface, mas não protege os dados.</p></details>
+<details><summary>Como testar uma iteração?</summary><p>Teste o caminho esperado e as situações de erro. No PetCare, tente cadastrar um animal com tutor válido e depois sem selecionar tutor. Confira se o histórico mostra as consultas do animal correto e se um perfil sem permissão tem a edição bloqueada. Esses são exemplos de testes para a aplicação.</p></details>
+</section>
+<section id="petcare">
+<h2>Questão dissertativa · PetCare</h2>
+<p>O PetCare foi pensado para centralizar tutores, animais, veterinários, consultas e histórico em clínicas veterinárias. Use os cinco itens abaixo para estruturar sua resposta.</p>
+<details open><summary>A · Como a equipe conduziu o projeto?</summary><p>Comece pelo estudo de viabilidade e pela definição do escopo. Explique a ordem do trabalho nas telas e na navegação. Complete com a versão e as funcionalidades que sua equipe efetivamente entregou.</p></details>
+<details><summary>B · Quais recursos Low Code foram usados?</summary><p>O projeto escolheu o Power Apps Canvas para a interface. Identifique os controles que vocês realmente configuraram, como telas e botões de navegação. O planejamento previa o Dataverse para relacionar animal, tutor, veterinário e consulta. Descreva a integração como concluída somente se ela foi implementada.</p></details>
+<details><summary>C · Quem participou e como contribuiu?</summary><p>Use a sequência pessoa ou grupo → contribuição → decisão da equipe. Um ponto para desenvolver é a revisão interna da ordem do trabalho, que priorizou a navegação antes do banco. Se houve avaliação por professores, colegas ou profissionais da clínica, descreva a sugestão recebida e como ela foi tratada.</p></details>
+<details><summary>D · Onde aparecem RAD e Low Code?</summary><p>Relacione a montagem visual das telas e controles à abordagem Low Code. Relacione a avaliação da interface e a decisão de ajustar o fluxo à prática iterativa do RAD. Explique como a possibilidade de alterar a navegação durante o desenvolvimento ajudou a equipe a revisar o protótipo.</p></details>
+<details><summary>E · Que situação exigiu uma revisão?</summary><p>As telas precisavam estar conectadas para formar um percurso navegável. A equipe priorizou associar os botões da barra lateral às páginas correspondentes antes de integrar os dados. Ao responder, conte o motivo da mudança, a decisão tomada e o resultado que vocês observaram.</p></details>
+<article><h3><label for="draft">Treine a resposta</label></h3><textarea id="draft" aria-describedby="draft-note" placeholder="Explique o projeto com suas palavras."></textarea><p class="muted" id="draft-note">O rascunho fica nesta página enquanto ela estiver aberta.</p></article>
+</section>
+<section id="integracao">
+<h2>Integração entre sistemas</h2>
+<div class="grid">
+<article><h3>Middleware</h3><p>Camada intermediária que encaminha, transforma ou coordena dados. Em uma loja, pode conectar vendas, estoque e financeiro e reduzir integrações ponto a ponto. As aplicações ainda precisam concordar sobre protocolos e formatos.</p></article>
+<article><h3>Webhook</h3><p>Quando ocorre um evento, o sistema de origem envia uma requisição HTTP ao endereço cadastrado. Exemplo: a plataforma avisa a loja que foi aprovado um pagamento. Se a loja consulta o status periodicamente, esse mecanismo se chama <em>polling</em>.</p></article>
+<article><h3>Síncrono e assíncrono</h3><p>No síncrono, o fluxo aguarda a resposta antes de seguir. No assíncrono, vendas pode colocar a solicitação de baixa em uma fila e continuar atendendo pedidos enquanto o estoque processa a mensagem.</p></article>
+<article><h3>Kafka e RabbitMQ</h3><p>Ambos distribuem mensagens entre aplicações. Kafka mantém eventos em tópicos e permite releitura conforme a retenção configurada. RabbitMQ costuma encaminhar mensagens para filas, que os consumidores processam e confirmam.</p></article>
+</div>
+<details><summary>Por que tratar mensagens duplicadas?</summary><p>Uma tentativa de entrega pode ser repetida quando há falha. Se o estoque receber duas vezes a mensagem de um mesmo pedido, pode usar o identificador da operação para aplicar a baixa uma única vez. Essa propriedade é chamada de idempotência.</p></details>
+</section>
+<section id="simulado">
+<h2>Simulado comentado</h2>
+<p class="muted">Questões objetivas adaptadas da lista, com duas questões extras. Pratique a questão 2 no bloco do PetCare.</p>
+<form id="quiz">
+<div id="questions"></div>
+<div class="actions"><button type="submit">Corrigir respostas</button><button class="secondary" type="reset">Refazer</button></div>
+<output id="score" aria-live="polite" tabindex="-1"></output>
+</form>
+<noscript>Ative o JavaScript no navegador para usar a correção interativa.</noscript>
+</section>
+<footer>Base de estudo · Lista de exercício e proposta do PetCare</footer>
+</main>
+<script>
+const items = [
+  ['Q1 · Qual sequência corresponde a Microsoft 365, aplicações corporativas robustas, colaboração negócio–TI e CRM?', ['Power Apps, OutSystems, Mendix e Salesforce Lightning', 'Mendix, Power Apps, Salesforce Lightning e OutSystems', 'Salesforce Lightning, Mendix, OutSystems e Power Apps'], 0, 'Associe Power Apps ao ecossistema Microsoft, OutSystems a sistemas corporativos robustos, Mendix à colaboração e Salesforce Lightning ao CRM.'],
+  ['Q3 · Professores avaliam versões iniciais e sugerem melhorias. A equipe usa uma plataforma visual. O que isso demonstra?', ['Usar plataforma visual por si só já caracteriza RAD.', 'Low Code reduz a programação manual e RAD organiza ciclos com participação dos envolvidos.', 'A avaliação dos professores elimina a necessidade de testes.'], 1, 'Os componentes visuais exemplificam Low Code. O feedback incorporado em ciclos exemplifica RAD.'],
+  ['Q4 · Quais afirmações são verdadeiras? I. No Code permite criar sem escrever código. II. Low Code dispensa lógica. III. Integrações complexas podem exigir código personalizado.', ['I e II', 'II e III', 'I e III'], 2, 'A lógica continua presente em condições, regras e validações. I e III correspondem à alternativa E da lista.'],
+  ['Q5 · Como um middleware ajuda vendas, estoque e financeiro?', ['Substitui os três sistemas.', 'Intermedeia a comunicação e reduz integrações diretas.', 'Exige que todos usem o mesmo banco e linguagem.'], 1, 'O middleware atua entre os sistemas, que podem permanecer independentes.'],
+  ['Q6 · O pagamento foi aprovado e a plataforma envia HTTP para o endereço cadastrado da loja. Qual mecanismo é esse?', ['Webhook', 'Polling', 'Banco compartilhado'], 0, 'O evento dispara uma notificação HTTP da plataforma para a loja.'],
+  ['Q7 · Vendas envia uma mensagem e segue operando enquanto o estoque processa. Como se classifica essa comunicação?', ['Síncrona porque os sistemas trocam dados.', 'Síncrona porque um destinatário processa a mensagem.', 'Assíncrona porque o remetente segue sem aguardar o processamento.'], 2, 'O critério é se o fluxo do remetente aguarda a conclusão para prosseguir.'],
+  ['Q8 · O que Kafka e RabbitMQ têm em comum?', ['Ambos distribuem mensagens entre aplicações.', 'Ambos substituem integralmente o banco de dados.', 'Ambos exigem que todos os serviços usem o mesmo código.'], 0, 'Kafka e RabbitMQ podem integrar sistemas por mensagens, com modelos e características arquiteturais diferentes.'],
+  ['Extra · Um tutor pode ter vários animais, e cada animal tem um tutor. Que relacionamento é esse, na direção tutor → animal?', ['Um para um', 'Um para muitos', 'Muitos para muitos'], 1, 'Um tutor pode ser referenciado por vários registros de animais.'],
+  ['Extra · O estoque recebeu duas vezes a mensagem do mesmo pedido. O que ajuda a impedir uma baixa duplicada?', ['Trocar a cor do botão de confirmação.', 'Exigir o mesmo banco em todos os sistemas.', 'Identificar a operação e registrar que ela já foi aplicada.'], 2, 'Identificar operações já processadas ajuda a tornar a baixa idempotente.']
+];
+
+const quiz = document.getElementById('quiz');
+const score = document.getElementById('score');
+const fields = items.map(([prompt, options], index) => {
+  const field = document.createElement('fieldset');
+  const caption = document.createElement('legend');
+  caption.textContent = prompt;
+  field.append(caption);
+  options.forEach((option, position) => {
+    const label = document.createElement('label');
+    const input = document.createElement('input');
+    input.type = 'radio';
+    input.name = 'question-' + index;
+    input.value = position;
+    label.append(input, document.createTextNode(option));
+    field.append(label);
+  });
+  const feedback = document.createElement('p');
+  feedback.hidden = true;
+  field.append(feedback);
+  document.getElementById('questions').append(field);
+  return {field, feedback};
+});
+
+function clearResults() {
+  score.textContent = '';
+  fields.forEach(({feedback}) => { feedback.hidden = true; });
+}
+
+quiz.addEventListener('submit', event => {
+  event.preventDefault();
+  let correct = 0;
+  let answered = 0;
+  fields.forEach(({field, feedback}, index) => {
+    const [, options, answer, explanation] = items[index];
+    const selected = field.querySelector('input:checked');
+    const matches = selected?.value === String(answer);
+    if (selected) answered++;
+    if (matches) correct++;
+    const status = matches ? 'Correta.' : selected ? 'Incorreta.' : 'Em branco.';
+    feedback.className = matches ? 'correct' : 'review';
+    feedback.textContent = status + ' Resposta: ' + options[answer] + ' ' + explanation;
+    feedback.hidden = false;
+  });
+  score.textContent = correct + ' de ' + items.length + ' acertos · ' + (items.length - answered) + ' em branco';
+  score.focus();
+});
+quiz.addEventListener('reset', clearResults);
+quiz.addEventListener('change', clearResults);
+</script>
+</body>
+</html>
